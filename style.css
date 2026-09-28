@@ -1,0 +1,495 @@
+*{
+    margin:0;
+    padding:0;
+     font-family: 'Space Grotesk' , sans-serif;
+
+
+}
+
+/* Heading Styles  */
+html{
+    background-color:var(--bg);
+    transition:0.4s;
+    
+}
+
+h1 , h2 , h3 , h4{
+    font-family: 'Space Grotesk' , sans-serif;
+    color:var(--name);
+}
+
+
+.heading{
+    border:1px solid aquamarine;
+    border-left:0px;
+    border-right:0px;
+    margin-top:0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    padding:0rem 1rem;
+    
+}
+.name{
+    font-size:1rem;
+   
+
+}
+
+.heading-name{
+  background: linear-gradient(90deg, #00ff9d, #00d4ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 15px rgba(0,255,157,0.4);
+}
+
+
+
+
+.nit{
+    font-size:1rem;
+}
+
+.nit-heading{
+     background: linear-gradient(90deg, #00d4ff, #00ff9d);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 10px rgba(0,212,255,0.3);
+}
+
+
+/* Heading Navbar */
+.navbar{
+    border:1px solid aquamarine;
+
+     margin:8px;
+     margin-top:0px;
+     border-top:0px;
+    display: flex;
+    justify-content:space-evenly;
+    padding:0.5rem 0rem;
+    flex-wrap: wrap;
+   
+   
+}
+
+.navbar a{
+     text-decoration: none;
+     color:gray;
+     
+     
+     margin:5px 5px;
+     /* border:1px solid greenyellow; */
+     opacity:90%;
+     flex-grow:1;
+     text-align: center;
+}
+.navbar a:hover{
+    transform:scale(1.2);
+    transition:0.5s;
+    color:var(--anchor);
+}
+
+/* INTRODUCTION SECTION */
+
+.hero{
+    border:1px solid aqua;
+    height:auto;
+    margin:1rem;
+    display:grid;
+    grid-template-columns:1fr 2fr;
+    grid-template-rows:1fr;
+    background-image:linear-gradient(rgba(11, 9, 9, 0.85),rgba(19, 13, 13, 0.85)),url(./gate_nitrr_2026.jpg);
+    background-size: cover;
+   
+    
+
+}
+
+.hero:hover{
+    box-shadow: 0 0  15px   6px rgb(36, 141, 116);
+    transition:0.5s;
+
+}
+
+.photo-div{
+    height:65%;
+    width:80%;
+    align-self: center;
+    justify-self: end;
+    /* transition: cubic-bezier(0.075, 0.82, 0.165, 1); */
+    border:4px solid aquamarine;
+    
+    object-fit: contain;
+}
+
+
+.photo{
+    height:100%;
+    width:100%;
+   
+}
+
+.intro-txt{
+    color:lightslategray;
+    font-size:0.8rem;
+    align-self: center;
+    padding-left:1rem;
+
+}
+
+/* Project Section */
+
+.project-section{
+    display: flex;
+    border:2px solid white;
+    border-right:0px;
+    border-left:0px;
+    height:auto;
+    margin-bottom:1rem;
+
+    
+    flex-wrap: wrap;
+   
+}
+
+.projects{
+    display: flex;
+    flex-direction: column;
+    border:1px solid aquamarine;
+    margin:1rem;
+    margin-top:10px;
+    margin-bottom:10px;
+    flex-basis:12rem;
+     flex-grow:1;
+      
+   
+}
+
+.projects:hover{
+    box-shadow: 0 0  15px   6px rgb(36, 141, 116);
+    transition:0.8s;
+
+}
+.project-heading{
+    font-weight:400;
+    justify-items: center;
+    margin-top:2rem;
+
+}
+
+.achievements{
+    display: flex;
+    flex-direction: column;
+     border:1px solid aquamarine;
+     margin:1rem;
+
+     margin-top:10px;
+    margin-bottom:10px;
+     flex-basis:12rem;
+      flex-grow:1;
+      justify-content: center;
+      align-content: center;
+       
+
+   
+
+}
+
+.achievements-heading{
+    font-weight: 400;
+    justify-items: center;
+    margin-top:2rem;
+
+}
+
+.achievements-txt{
+    color:aliceblue;
+    padding:3rem;
+}
+
+.achievements-txt ul li{
+    margin-bottom:10px;
+}
+
+.achievements:hover{
+    box-shadow: 0 0  15px   6px rgb(36, 141, 116);
+    transition:0.5s;
+
+}
+.Skills-section{
+    border-width:4px;
+       
+       height: auto;
+       border:2px solid whitesmoke;
+       margin:1rem;
+       padding:1rem;
+    
+   
+    justify-items: center;
+    align-items: stretch;
+    background: rgba(0, 0, 0, 0.08);
+}
+.skills-grid{
+    display: grid;
+     gap: 1rem;
+     width:100%;
+    border: 1px solid whitesmoke;
+    padding: 1rem;
+    margin: 1rem;
+    color: aliceblue;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: center;
+    justify-items: center;
+}
+
+.svg-icons{
+    height:2rem;
+    width:2rem;
+    object-fit: contain;
+    margin-right:4px;
+}
+
+.skills-card{
+    display: flex;
+    align-items: center;
+    padding:1rem;
+    border:1px solid aquamarine;
+    width:15rem;
+    justify-content: center;
+    border-radius:5px;
+    
+
+}
+
+
+/* Footer Section */
+
+.contact{
+    display: flex;
+    justify-content:center;
+    gap:2rem;
+}
+.LinkedIn{
+    display: flex;
+   
+  
+  
+    
+}
+.LinkedIn-svg{
+    height:3rem;
+    width:3rem;
+    margin-top:4px;
+    src: url("");
+    
+    
+    
+}
+
+.TG{
+    display:flex;
+    flex-direction: column;
+}
+
+.Tele-svg{
+    height:3rem;
+    width: 3rem;
+     margin-top:4px;
+}
+
+@media(max-width:1800px){
+    html{
+        font-size:96%;
+    }
+    .name{
+        font-size:2.7rem;
+    }
+    .nit{
+        font-size:2rem;
+    }
+    .achievements-heading{
+        font-size:2rem;
+    }
+    .achievements-txt{
+        font-size:1.5rem;
+    }
+
+    .project-heading{
+        font-size:2rem;
+    }
+
+
+    .intro-txt{
+    color:lightslategray;
+    font-size:1.7rem;
+    align-self: center;
+    padding-left:1rem;
+    padding-top:1rem;
+    padding-bottom:1rem;
+
+}
+.navbar a{
+    font-size:1.5rem;
+}
+
+
+}
+
+@media(max-width:1500px){
+    html{
+        font-size:95%;
+    }
+
+    .name{
+        font-size:2.5rem;
+    }
+    .nit{
+        font-size:2rem;
+    }
+
+    .intro-txt{
+    color:lightslategray;
+    font-size:1.5rem;
+    align-self: center;
+    padding-left:1rem;
+    padding-top:1rem;
+    padding-bottom:1rem;
+
+}
+
+.project-heading{
+    font-weight:400;
+    font-size:2rem;
+    justify-items: center;
+    margin-top:2rem;
+
+}
+
+.achievements-heading{
+    font-weight: 400;
+    font-size:2rem;
+    justify-items: center;
+    margin-top:2rem;
+
+}
+
+.achievements-txt{
+    color:aliceblue;
+    font-size:1.2rem;
+    padding:3rem;
+}
+
+    .navbar a{
+     text-decoration: none;
+     color:turquoise;
+     font-size:1.2rem;
+     }
+
+}   
+
+
+
+
+@media(max-width:1260px){
+    html{
+        font-size:85%;
+    }
+
+    .name{
+        font-size:2rem;
+    }
+    .nit{
+        font-size:1.5rem;
+    }
+
+    .intro-txt{
+    color:lightslategray;
+    font-size:1.5rem;
+    align-self: center;
+    padding-left:1rem;
+    padding-top:1rem;
+    padding-bottom:1rem;
+
+}
+
+.project-heading{
+    font-weight:400;
+    font-size:1.5rem;
+    justify-items: center;
+    margin-top:2rem;
+    
+
+}
+
+.achievements-heading{
+    font-weight: 400;
+    font-size:1.5rem;
+    justify-items: center;
+    padding-top:1rem;
+    padding-left:1rem;
+    padding-right:1rem;
+
+}
+
+.achievements-txt{
+    color:aliceblue;
+    font-size:1rem;
+    padding:3rem;
+}
+
+    .navbar a{
+     text-decoration: none;
+     color:turquoise;
+     font-size:1.2rem;
+     }
+  
+}
+
+@media(max-width:900px){
+    html{
+        font-size:80%;
+    }
+}
+
+
+@media(max-width:750px){
+    html{
+        font-size:76%;
+    }
+}
+
+@media(max-width:600px){
+    html{
+        font-size:74%;
+    }
+}
+
+@media(max-width:550px){
+    html{
+        font-size:72%;
+    }
+    .project-section{
+        flex-direction: column;
+    }
+    .achievements-txt{
+        justify-items: center;
+    }
+}
+
+@media(max-width:400px){
+    html{
+        font-size:68%;
+    }
+}
+
+
+:root{
+    --bg:#000000;
+
+--white-txt:aliceblue;
+--name:rgb(2, 223, 149);
+--anchor:greenyellow;
+}
